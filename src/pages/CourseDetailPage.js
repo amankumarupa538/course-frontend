@@ -14,7 +14,7 @@ export default function CourseDetailPage(){
       <div className="container-centered py-5">
         <div className="row">
           <div className="col-md-8">
-            <img src={course.imageUrl || `https://source.unsplash.com/1000x500/?${encodeURIComponent(course.title)}`} className="img-fluid rounded mb-3" />
+           <img src={course.imageUrl || `https://source.unsplash.com/1000x500/?${encodeURIComponent(course.title)}`} className="img-fluid rounded mb-3" />
             <h2>{course.title}</h2>
             <p className="text-muted">Instructor: {course.instructorName || "Instructor"}</p>
             <p>{course.description}</p>

@@ -8,14 +8,20 @@ import CourseDetailPage from "../pages/CourseDetailPage";
 import CheckoutPage from "../pages/CheckoutPage";
 import MyCoursesPage from "../pages/MyCoursesPage";
 import InstructorDashboard from "../pages/InstructorDashboard";
+import AboutPage from "../pages/AboutPage";
+import ContactPage from "../pages/ContactPage";
+
+
 
 export default function AppRoutes() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/about" element={<AboutPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/signup" element={<SignupPage />} />
+        <Route path="/contact" element={<ContactPage />} />
 
         <Route path="/courses" element={<CourseListPage />} />
         <Route path="/courses/:id" element={<CourseDetailPage />} />
